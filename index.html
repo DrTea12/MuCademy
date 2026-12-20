@@ -481,9 +481,12 @@
         </div>
       </div>
 
-      <!-- PRIMARY TOP-LEVEL MENU: Play Game | Piano Mastery Academy -->
+      <!-- PRIMARY TOP-LEVEL MENU: Overview | Play Game | Music Academy -->
       <nav class="flex bg-[#141c2f] border border-[#263554] rounded-xl p-0.5 text-xs font-bold">
-        <button id="navGameBtn" class="main-nav-btn px-3 py-1.5 rounded-lg bg-sky-500 text-slate-950 shadow transition flex items-center gap-1.5">
+        <button id="navOverviewBtn" class="main-nav-btn px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 shadow transition flex items-center gap-1.5">
+          <span>🏠</span><span>Overview</span>
+        </button>
+        <button id="navGameBtn" class="main-nav-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span>🎮</span><span>Play Game</span>
         </button>
         <button id="navAcademyBtn" class="main-nav-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5">
@@ -551,9 +554,155 @@
   <main class="flex-1 w-full max-w-[1400px] mx-auto px-2 sm:px-4 py-2.5 flex flex-col gap-2.5">
 
     <!-- =================================================================== -->
+    <!-- VIEW 0: WEBSITE OVERVIEW / HOW IT WORKS                             -->
+    <!-- =================================================================== -->
+    <section id="viewOverview" class="flex flex-col gap-3.5">
+      <!-- Hero Welcome Card -->
+      <div class="bg-gradient-to-br from-[#131d36] via-[#10182b] to-[#1a1333] border border-[#2a3b61] rounded-2xl p-5 sm:p-7 shadow-2xl">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-amber-300 text-[11px] font-bold uppercase tracking-wider mb-3">
+              Welcome to KeyChord Studio · MuCademy
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
+              Learn Music, Play 12 Instruments &amp; Master Real Songs — Right From Your Keyboard
+            </h2>
+            <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">
+              This website turns your computer keyboard into a real, playable 2-, 3-, or 4-octave instrument with built-in Web Audio sound synthesis — no downloads, no plugins, and no prior music experience needed. Learn the basics in <strong class="text-purple-300">Music Academy</strong>, pass each lesson's test to earn mastery, then jump into <strong class="text-sky-300">Play Game</strong> to play falling-note songs or upload your own.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2.5">
+              <button id="ovGoGameBtn" class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow-lg shadow-sky-500/20 transition flex items-center gap-1.5">
+                <span>🎮</span><span>Start Playing →</span>
+              </button>
+              <button id="ovGoAcademyBtn" class="px-4 py-2 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-purple-600/20 transition flex items-center gap-1.5">
+                <span>🎓</span><span>Open Music Academy →</span>
+              </button>
+              <button id="ovGoRhythmBtn" class="px-4 py-2 rounded-xl bg-[#192440] hover:bg-[#223054] border border-[#30446e] text-emerald-300 font-bold text-xs sm:text-sm transition flex items-center gap-1.5">
+                <span>⏱️</span><span>Rhythm &amp; Timing Lab</span>
+              </button>
+              <button id="ovOpenSongsBtn" class="px-4 py-2 rounded-xl bg-[#192440] hover:bg-[#223054] border border-[#30446e] text-slate-200 font-bold text-xs sm:text-sm transition flex items-center gap-1.5">
+                <span>📂</span><span>Browse / Upload Songs</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Stats Box -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2.5 shrink-0 lg:w-[270px]">
+            <div class="bg-[#0b1020]/80 border border-[#243252] rounded-xl p-3 text-center">
+              <div class="text-xl font-extrabold text-sky-400 mono">12</div>
+              <div class="text-[11px] text-slate-400 font-medium">Instruments</div>
+            </div>
+            <div class="bg-[#0b1020]/80 border border-[#243252] rounded-xl p-3 text-center">
+              <div class="text-xl font-extrabold text-emerald-400 mono">12</div>
+              <div class="text-[11px] text-slate-400 font-medium">Built-in Songs</div>
+            </div>
+            <div class="bg-[#0b1020]/80 border border-[#243252] rounded-xl p-3 text-center">
+              <div class="text-xl font-extrabold text-purple-400 mono">26</div>
+              <div class="text-[11px] text-slate-400 font-medium">Tested Lessons</div>
+            </div>
+            <div class="bg-[#0b1020]/80 border border-[#243252] rounded-xl p-3 text-center">
+              <div id="ovMasteryTotal" class="text-xl font-extrabold text-amber-400 mono">0 / 26</div>
+              <div class="text-[11px] text-slate-400 font-medium">Mastered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Quick Start -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div class="bg-[#0f1626]/95 border border-[#1f2c48] rounded-xl p-4 flex flex-col gap-1.5">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-400/20 text-amber-300 text-xs font-extrabold flex items-center justify-center mono">1</span>
+            <h3 class="text-sm font-extrabold text-white">Pick Your Instrument &amp; Span</h3>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Use the top bar to switch between <strong class="text-white">12 instruments</strong> (Grand Piano, Guitars, Bass, Violin, Organ, Synth, Flute, Trumpet, Xylophone, Drums) and pick <strong class="text-amber-300">2, 3, or 4 octaves</strong> (24–49 keys).
+          </p>
+        </div>
+        <div class="bg-[#0f1626]/95 border border-[#1f2c48] rounded-xl p-4 flex flex-col gap-1.5">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-300 text-xs font-extrabold flex items-center justify-center mono">2</span>
+            <h3 class="text-sm font-extrabold text-white">Learn &amp; Pass Lesson Tests</h3>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Open <strong class="text-purple-300">Music Academy</strong> for beginner guides, sheet music, chords, ear training, rhythm/metronome, and keys/dynamics. At the end of each lesson, pass its <strong class="text-emerald-300">interactive test</strong> to increase your mastery by <strong class="text-white">+1</strong>.
+          </p>
+        </div>
+        <div class="bg-[#0f1626]/95 border border-[#1f2c48] rounded-xl p-4 flex flex-col gap-1.5">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-sky-500/20 text-sky-300 text-xs font-extrabold flex items-center justify-center mono">3</span>
+            <h3 class="text-sm font-extrabold text-white">Play Falling Notes or Upload</h3>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Switch to <strong class="text-sky-300">Play Game</strong> to play built-in songs with live timing feedback, slow down the speed, turn on <strong class="text-white">Wait Mode</strong> to practice at your own pace, or upload your own <strong class="text-amber-300">.mid / .mp3 / .wav</strong> files.
+          </p>
+        </div>
+      </div>
+
+      <!-- Detailed Section Map -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-sky-300 mb-1.5">🎹 Real Adjacent QWERTY Mapping</h3>
+          <p class="text-xs text-slate-300 leading-relaxed mb-2">
+            Adjacent computer keys map to adjacent piano keys so your fingers move like they do on a real keyboard:
+          </p>
+          <ul class="space-y-1 text-[11px] text-slate-300 mono">
+            <li><span class="text-amber-300 font-bold">Z X C V B N M</span> → Low octave (C3–B3)</li>
+            <li><span class="text-sky-300 font-bold">A S D F G H J K L ; '</span> → Mid (C4–F5)</li>
+            <li><span class="text-purple-300 font-bold">W E · T Y U · O P</span> → Black keys (♯/♭)</li>
+            <li><span class="text-emerald-300 font-bold">[ ] \ - = 0</span> → Upper notes (G5–C6)</li>
+          </ul>
+          <p class="mt-2 text-[11px] text-slate-400">Tip: Press <kbd class="px-1 py-0.5 rounded bg-[#1b253d] border border-[#304066] text-sky-300 mono">↓</kbd> / <kbd class="px-1 py-0.5 rounded bg-[#1b253d] border border-[#304066] text-sky-300 mono">↑</kbd> anytime to shift octaves.</p>
+        </div>
+
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-emerald-300 mb-1.5">🎮 4 Ways to Play in Game Mode</h3>
+          <ul class="space-y-1.5 text-xs text-slate-300 leading-relaxed">
+            <li><strong class="text-white">Rhythm:</strong> Hit falling notes on time for <span class="text-emerald-300 font-bold">±65ms PERFECT</span>, <span class="text-sky-300 font-bold">±145ms GREAT</span>, or <span class="text-amber-300 font-bold">±340ms GOOD</span>.</li>
+            <li><strong class="text-white">Wait Mode:</strong> Falling notes pause until you press the right key — ideal for first-time learning.</li>
+            <li><strong class="text-white">Auto Demo:</strong> Watch and listen as the app plays any song for you.</li>
+            <li><strong class="text-white">Free Play:</strong> Improvise freely on the live instrument below.</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-purple-300 mb-1.5">🎓 Inside the Music Academy</h3>
+          <ul class="space-y-1.5 text-xs text-slate-300 leading-relaxed">
+            <li><strong class="text-white">Start Here:</strong> Plain-English guides &amp; glossaries for all 12 instruments.</li>
+            <li><strong class="text-white">Detailed Lessons:</strong> 26 step-by-step lessons with <span class="text-emerald-300 font-bold">interactive tests</span> that unlock mastery.</li>
+            <li><strong class="text-white">Sight-Reading:</strong> Treble &amp; bass staff practice with <span class="text-rose-300 font-bold">♯ / ♭</span> toggle.</li>
+            <li><strong class="text-white">Chords, Fingers &amp; Ear:</strong> Live chord shapes, finger numbers, and interval ear quiz.</li>
+            <li><strong class="text-white">Timing &amp; Theory:</strong> Note values, rests, metronome, tap trainer, Circle of Fifths &amp; dynamics.</li>
+          </ul>
+        </div>
+
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-amber-300 mb-1.5">🎵 Songs &amp; Custom Upload</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Click <strong class="text-white">Songs / Upload</strong> in the top bar to search 12 classics (Ode to Joy, Für Elise, Canon in D, Minuet in G, and more), paste your own note sequence, or upload a <strong class="text-amber-300">.mid</strong> MIDI file, <strong class="text-amber-300">.mp3 / .wav / .ogg / .m4a</strong> audio track (with automatic pitch detection), or <strong class="text-amber-300">.json / .txt</strong> file.
+          </p>
+        </div>
+
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-pink-300 mb-1.5">📈 How Lesson Mastery Works</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            In <strong class="text-white">Detailed Lessons</strong>, every lesson ends with a quick 2-question test covering exactly what you just learned. Answer both questions correctly to pass — your mastery counter increases by <strong class="text-emerald-300">+1</strong> automatically and stays saved in your browser.
+          </p>
+        </div>
+
+        <div class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-4">
+          <h3 class="text-sm font-extrabold text-cyan-300 mb-1.5">🔊 Pure Built-In Audio</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Every instrument, metronome woodblock click, quiz cue, and chord chime is synthesized live in your browser using the Web Audio API. Click the speaker icon in the top-right corner anytime to mute or adjust audio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
     <!-- VIEW 1: RHYTHM GAME STAGE                                           -->
     <!-- =================================================================== -->
-    <div id="viewGame" class="flex flex-col gap-2.5">
+    <div id="viewGame" class="hidden flex flex-col gap-2.5">
       <!-- Song & Controls Bar -->
       <section class="bg-[#0f1626]/90 border border-[#1f2c48] rounded-xl p-2.5 sm:px-4 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-2.5">
         <div class="flex items-center gap-2.5 flex-wrap">
@@ -684,6 +833,8 @@
           <button data-mod="chords" class="acad-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:bg-[#1a243d] transition">🎹 Chords &amp; Scales</button>
           <button data-mod="fingers" class="acad-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:bg-[#1a243d] transition">✋ Fingerings &amp; Hands</button>
           <button data-mod="ear" class="acad-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:bg-[#1a243d] transition">👂 Ear Training</button>
+          <button data-mod="rhythm" class="acad-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:bg-[#1a243d] transition">⏱️ Rhythm &amp; Timing Lab</button>
+          <button data-mod="theory" class="acad-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:bg-[#1a243d] transition">🔑 Keys &amp; Dynamics</button>
         </div>
       </div>
 
@@ -726,10 +877,16 @@
                 <button data-clef="bass" class="clef-btn px-2.5 py-1 rounded-md bg-[#18233a] text-slate-300 hover:text-white">Bass Clef (Left Hand)</button>
                 <button data-clef="both" class="clef-btn px-2.5 py-1 rounded-md bg-[#18233a] text-slate-300 hover:text-white">Grand Staff (Both)</button>
               </div>
-              <label class="flex items-center gap-1.5 text-xs text-slate-300 cursor-pointer">
-                <input id="sightHintToggle" type="checkbox" checked class="accent-sky-400" />
-                <span>Show mnemonics &amp; hint</span>
-              </label>
+              <div class="flex items-center gap-3 flex-wrap">
+                <label class="flex items-center gap-1.5 text-xs text-amber-200 cursor-pointer">
+                  <input id="sightAccidentalToggle" type="checkbox" class="accent-amber-400" />
+                  <span>Include ♯ / ♭</span>
+                </label>
+                <label class="flex items-center gap-1.5 text-xs text-slate-300 cursor-pointer">
+                  <input id="sightHintToggle" type="checkbox" checked class="accent-sky-400" />
+                  <span>Show mnemonics &amp; hint</span>
+                </label>
+              </div>
             </div>
             <!-- Crisp SVG Musical Staff -->
             <div class="staff-card p-3 flex items-center justify-center relative">
@@ -883,6 +1040,82 @@
           </div>
         </div>
 
+        <!-- MODULE 6: RHYTHM & TIMING LAB (Note Values, Rests, Time Signatures, Metronome) -->
+        <div id="mod-rhythm" class="acad-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-3.5">
+          <div class="lg:col-span-7 flex flex-col gap-2.5">
+            <div class="bg-[#141d33] border border-[#2a3b61] rounded-xl p-3">
+              <div class="flex items-center justify-between gap-2 flex-wrap mb-2">
+                <h3 class="text-sm font-extrabold text-white">Note Values &amp; Rests (Click any card to hear it!)</h3>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold">In 4/4 Time</span>
+              </div>
+              <div id="noteValuesGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+            </div>
+            <div class="bg-[#10182b] border border-[#23304d] rounded-xl p-2.5 text-[11px] text-slate-300 flex flex-wrap gap-3 justify-between">
+              <span><strong class="text-amber-300">Rests (Silence!):</strong> <span class="mono">𝄻</span> Whole = 4 beats · <span class="mono">𝄼</span> Half = 2 · <span class="mono">𝄽</span> Quarter = 1 · <span class="mono">𝄾</span> Eighth = ½</span>
+              <span class="text-sky-300 font-semibold">Dot Rule: a dot adds HALF the note’s value (2 + 1 = 3 beats).</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-[#141d33] border border-[#2a3b61] rounded-xl p-3.5 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-sm font-extrabold text-white">Live Metronome &amp; Beat Trainer</h3>
+                <span id="tempoNamePill" class="text-[10px] px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 font-bold">Allegro (Fast)</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2 mb-3">
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 mb-1">Time Signature</label>
+                  <select id="timeSigSelect" class="w-full bg-[#0a0f1d] border border-[#253252] rounded-lg px-2 py-1.5 text-xs font-bold text-white outline-none mono">
+                    <option value="4">4/4 (Pop / Rock)</option>
+                    <option value="3">3/4 (Waltz: 1-2-3)</option>
+                    <option value="6">6/8 (Flowing: 1-2-3-4-5-6)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-400 mb-1">Speed: <span id="metroBpmLabel" class="text-sky-300 mono">120</span> BPM</label>
+                  <input id="metroBpmSlider" type="range" min="60" max="180" value="120" class="w-full accent-sky-400 mt-1" />
+                </div>
+              </div>
+              <div id="metroBeatDots" class="flex items-center justify-center gap-2.5 py-2.5 bg-[#0a0f1d] border border-[#1f2c48] rounded-xl"></div>
+            </div>
+            <div class="flex gap-2">
+              <button id="metroToggleBtn" class="flex-1 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition">▶ Start Metronome</button>
+              <button id="metroTapBtn" class="flex-1 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">Tap Beat</button>
+            </div>
+            <div id="metroFeedback" class="text-center text-xs font-bold text-slate-400 min-h-[18px] mono">Start the metronome and tap along on the beat!</div>
+          </div>
+        </div>
+
+        <!-- MODULE 7: KEY SIGNATURES, PROGRESSIONS & DYNAMICS -->
+        <div id="mod-theory" class="acad-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-3.5">
+          <div class="lg:col-span-5 bg-[#141d33] border border-[#2a3b61] rounded-xl p-3.5 flex flex-col gap-2.5">
+            <h3 class="text-sm font-extrabold text-white">Key Signatures (Circle of Fifths)</h3>
+            <p class="text-[11px] text-slate-300">Pick a major key to see its exact sharps/flats and light up its full scale on the piano below:</p>
+            <div id="keySigGrid" class="grid grid-cols-4 gap-1.5"></div>
+            <div id="keySigDetail" class="bg-[#0b1020] border border-[#1f2c48] rounded-xl p-2.5 text-xs text-slate-200 leading-relaxed"></div>
+            <button id="playKeySigScaleBtn" class="w-full py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-extrabold text-xs transition">▶ Play This Key’s Scale</button>
+          </div>
+
+          <div class="lg:col-span-4 bg-[#141d33] border border-[#2a3b61] rounded-xl p-3.5 flex flex-col gap-2">
+            <h3 class="text-sm font-extrabold text-white">Hit Chord Progressions</h3>
+            <p class="text-[11px] text-slate-300">Real songs cycle through a few chords in a pattern. Click to hear &amp; watch:</p>
+            <div id="progressionsList" class="flex flex-col gap-1.5"></div>
+          </div>
+
+          <div class="lg:col-span-3 bg-[#141d33] border border-[#2a3b61] rounded-xl p-3.5 flex flex-col gap-2">
+            <h3 class="text-sm font-extrabold text-white">Volume &amp; Dynamics</h3>
+            <div class="space-y-1.5 text-[11px]">
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-sky-300">pp</span><span class="text-slate-300">Pianissimo — Whisper</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-sky-300">p</span><span class="text-slate-300">Piano — Soft</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-emerald-300">mp / mf</span><span class="text-slate-300">Medium soft / loud</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-amber-300">f</span><span class="text-slate-300">Forte — Bold &amp; loud</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-rose-300">ff</span><span class="text-slate-300">Fortissimo — Powerful</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-purple-300">cresc.</span><span class="text-slate-300">Gradually louder</span></div>
+              <div class="bg-[#0b1020] rounded-lg px-2.5 py-1.5 flex justify-between"><span class="mono font-extrabold text-purple-300">dim.</span><span class="text-slate-300">Gradually softer</span></div>
+            </div>
+          </div>
+        </div>
+
         <!-- MODULE 5: DETAILED INSTRUMENT LESSONS ROADMAP -->
         <div id="mod-roadmap" class="acad-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-3.5">
           <div class="lg:col-span-5 flex flex-col gap-2">
@@ -900,9 +1133,9 @@
               </div>
               <div class="flex items-center gap-2">
                 <button id="lessonDemoBtn" class="px-3 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition">▶ Hear &amp; See It</button>
-                <label class="flex items-center gap-1.5 text-xs font-bold text-emerald-300 bg-[#0b1020] px-2.5 py-1 rounded-lg border border-emerald-500/30 cursor-pointer">
-                  <input id="lessonDoneChk" type="checkbox" class="accent-emerald-400" />
-                  <span>Mastered</span>
+                <label id="lessonDoneLabel" class="flex items-center gap-1.5 text-xs font-bold text-slate-300 bg-[#0b1020] px-2.5 py-1 rounded-lg border border-[#2d3e66]" title="Pass the lesson test below to earn mastery">
+                  <input id="lessonDoneChk" type="checkbox" class="accent-emerald-400" disabled />
+                  <span id="lessonDoneText">🔒 Pass test to master</span>
                 </label>
               </div>
             </div>
@@ -915,6 +1148,18 @@
               <strong>Watch out for this beginner mistake:</strong> <span id="lessonDetailMistake"></span>
             </div>
             <div id="lessonDetailJumpRow" class="flex justify-end"></div>
+
+            <!-- Interactive Lesson Test (required to increase mastery by +1) -->
+            <div id="lessonTestSection" class="mt-1 bg-[#0c1324] border border-purple-500/35 rounded-xl p-3.5 flex flex-col gap-2.5">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-extrabold text-purple-300 uppercase tracking-wider">📝 Lesson Mastery Test</span>
+                  <span id="lessonTestStatusPill" class="text-[10px] font-bold mono px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">Pass to earn +1 mastery</span>
+                </div>
+                <button id="lessonTestActionBtn" class="px-3 py-1 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-[11px] transition">Start Test</button>
+              </div>
+              <div id="lessonTestBody" class="hidden flex flex-col gap-2"></div>
+            </div>
           </div>
         </div>
 
@@ -924,7 +1169,7 @@
     <!-- =================================================================== -->
     <!-- SHARED INTERACTIVE INSTRUMENT STAGE (Piano / Guitar / Drums)        -->
     <!-- =================================================================== -->
-    <section id="instrumentSection" class="bg-[#090e1a] border-x border-b border-[#23304d] rounded-b-xl overflow-hidden shadow-2xl">
+    <section id="instrumentSection" class="hidden bg-[#090e1a] border-x border-b border-[#23304d] rounded-b-xl overflow-hidden shadow-2xl">
       <div id="instrumentContainer" class="w-full border-t-2 border-[#38bdf8]/60">
         <!-- Rendered dynamically: Full 2/3/4-Octave Piano / Vibrating Guitar Strings / Drum Pads -->
       </div>
@@ -1153,7 +1398,7 @@
     // 2. APPLICATION STATE
     // =========================================================================
     const state = {
-      activeView: 'game',   // 'game' | 'academy'
+      activeView: 'overview',   // 'game' | 'academy'
       academyMod: 'guide',  // 'guide' | 'roadmap' | 'sight' | 'chords' | 'fingers' | 'ear'
       instrument: 'piano',
       layout: 'classic',
@@ -2016,8 +2261,16 @@
     let sightCurrent = SIGHT_TREBLE_NOTES[4];
     let sightStreak = 0, sightCorrect = 0, sightTotal = 0;
 
+    const SIGHT_ACCIDENTALS = [
+      { midi: 61, note: 'C#4', letter: 'C#', step: -2, clef: 'treble', ledger: true, acc: '♯', hint: 'C#4 is the black key right above Middle C.' },
+      { midi: 66, note: 'F#4', letter: 'F#', step: 1, clef: 'treble', acc: '♯', hint: 'F#4 is the first black key in the 3-black-key group.' },
+      { midi: 70, note: 'Bb4', letter: 'A#', step: 4, clef: 'treble', acc: '♭', hint: 'Bb4 (same key as A#4) is the top black key in the 3-group.' },
+      { midi: 63, note: 'Eb4', letter: 'D#', step: 0, clef: 'treble', acc: '♭', hint: 'Eb4 (same key as D#4) sits just left of E4.' },
+    ];
     function pickNextSightNote() {
-      const pool = sightClef === 'treble' ? SIGHT_TREBLE_NOTES : sightClef === 'bass' ? SIGHT_BASS_NOTES : [...SIGHT_TREBLE_NOTES, ...SIGHT_BASS_NOTES];
+      const basePool = sightClef === 'treble' ? SIGHT_TREBLE_NOTES : sightClef === 'bass' ? SIGHT_BASS_NOTES : [...SIGHT_TREBLE_NOTES, ...SIGHT_BASS_NOTES];
+      const accChk = document.getElementById('sightAccidentalToggle');
+      const pool = (accChk && accChk.checked && sightClef !== 'bass') ? [...basePool, ...SIGHT_ACCIDENTALS] : basePool;
       let next = pool[Math.floor(Math.random() * pool.length)];
       if (pool.length > 1 && next.midi === sightCurrent.midi) next = pool[(pool.indexOf(next) + 1) % pool.length];
       sightCurrent = next;
@@ -2067,6 +2320,11 @@
         s += `<line x1="${noteX - 24}" y1="${noteY}" x2="${noteX + 24}" y2="${noteY}" stroke="#0f172a" stroke-width="2.5" />`;
       }
 
+      // Optional sharp / flat accidental symbol
+      if (sightCurrent.acc) {
+        s += `<text x="${noteX - 32}" y="${noteY + 9}" font-size="28" font-weight="bold" fill="#dc2626" font-family="serif">${sightCurrent.acc}</text>`;
+      }
+
       // Notehead (tilted oval) + stem
       s += `<ellipse cx="${noteX}" cy="${noteY}" rx="12" ry="8.5" transform="rotate(-18 ${noteX} ${noteY})" fill="#0284c7" stroke="#0f172a" stroke-width="1.5" />`;
       const stemUp = sightCurrent.step < 4;
@@ -2082,7 +2340,7 @@
     function checkSightReadingAnswer(letter, playedMidi = null) {
       sightTotal++;
       const badge = document.getElementById('sightBadge');
-      const isRight = letter === sightCurrent.letter;
+      const isRight = letter === sightCurrent.letter || (playedMidi !== null && playedMidi % 12 === sightCurrent.midi % 12);
       const container = document.getElementById('instrumentContainer');
       const targetEl = container.querySelector(`[data-midi="${sightCurrent.midi}"]`);
 
@@ -2739,6 +2997,293 @@
       });
     }
 
+    // =========================================================================
+    // LESSON MASTERY TESTS (All 27 Lessons across 12 Instruments)
+    // Passing a lesson's test automatically marks it mastered (+1 mastery).
+    // =========================================================================
+    const LESSON_TESTS = {
+      p1: [
+        { q: 'Which white key sits immediately to the LEFT of every group of 2 black keys?', opts: ['C', 'F', 'E', 'G'], ans: 0, why: 'Every C on a real piano sits right to the left of the 2-black-key group.' },
+        { q: 'Which keyboard key plays Middle C (C4) in our default piano layout?', opts: ['S', 'A', 'D', 'Z'], ans: 1, why: 'The A key is anchored to Middle C (C4), marked with an amber dot.' },
+      ],
+      p2: [
+        { q: 'In the standard 5-finger C position (C–D–E–F–G), which finger number is your thumb?', opts: ['1', '3', '5', '2'], ans: 0, why: 'Thumbs are always finger 1 on both hands; pinkies are finger 5.' },
+        { q: 'Which 5 white keys make up the basic C 5-finger position?', opts: ['C–D–E–F–G', 'D–E–F–G–A', 'C–E–G–B–D', 'F–G–A–B–C'], ans: 0, why: 'Finger 1 on C through finger 5 on G gives you the 5-finger C position.' },
+      ],
+      p3: [
+        { q: 'What word spells the 4 SPACES of the treble clef from bottom to top?', opts: ['FACE', 'CAGE', 'EGBDF', 'BEAD'], ans: 0, why: 'Treble clef spaces from bottom to top spell F – A – C – E.' },
+        { q: 'Which note sits on the very bottom space of the treble clef staff?', opts: ['E', 'F', 'G', 'A'], ans: 1, why: 'F is the bottom space (first letter of F-A-C-E).' },
+      ],
+      p4: [
+        { q: 'What are the 5 LINES of the treble clef from bottom to top?', opts: ['E–G–B–D–F', 'F–A–C–E–G', 'G–B–D–F–A', 'C–D–E–F–G'], ans: 0, why: 'Remember: Every Good Boy Does Fine (E-G-B-D-F).' },
+        { q: 'Which note is on the middle (3rd) line of the treble clef?', opts: ['G', 'A', 'B', 'D'], ans: 2, why: 'Counting up E (1), G (2), B (3) lands on B.' },
+      ],
+      p5: [
+        { q: 'Which 3 notes form a C Major triad chord?', opts: ['C – E – G', 'C – F – A', 'C – D – G', 'C – E♭ – G'], ans: 0, why: 'A major triad stacks the root, major 3rd, and perfect 5th: C, E, and G.' },
+        { q: 'Which three chords are the primary I, IV, and V chords in the key of C?', opts: ['C, F, G', 'C, D, E', 'A, D, E', 'G, A, B'], ans: 0, why: 'Counting from C (1): F is 4 (IV) and G is 5 (V).' },
+      ],
+      p6: [
+        { q: 'Going UP the C Major scale with your right hand, which finger plays F right after your thumb passes under?', opts: ['Finger 1 (thumb)', 'Finger 4', 'Finger 5', 'Finger 2'], ans: 0, why: 'Play C(1), D(2), E(3), then tuck your thumb (1) under to land on F.' },
+        { q: 'How many distinct notes are in a full C Major scale from C4 up to C5 (including both Cs)?', opts: ['8 notes', '5 notes', '6 notes', '12 notes'], ans: 0, why: 'C–D–E–F–G–A–B–C gives 8 notes spanning one full octave.' },
+      ],
+      ep1: [
+        { q: 'How does the key layout of an electric piano compare to an acoustic grand piano?', opts: ['Identical white and black key layout', 'Black keys are removed', 'Reversed high-to-low', 'Only 12 keys total'], ans: 0, why: 'Acoustic and electric pianos share 100% of the same note geography.' },
+        { q: 'What kind of touch suits the electric piano best for its bell-like tone?', opts: ['Relaxed, even, softer touch', 'Stiff pounding', 'Holding every key permanently', 'Skipping the white keys'], ans: 0, why: 'A gentle, even touch lets the warm bell-like overtones ring cleanly.' },
+      ],
+      ep2: [
+        { q: 'Which 4 notes make up a lush Cmaj7 (C Major 7th) chord?', opts: ['C – E – G – B', 'C – E – G – B♭', 'C – F – A – C', 'C – D – G – B'], ans: 0, why: 'Adding B (the major 7th) on top of C–E–G gives Cmaj7 its dreamy sound.' },
+        { q: 'In which styles is Cmaj7 especially popular?', opts: ['Lo-fi, jazz, neo-soul & R&B', 'Only marching drums', 'Only siren sound effects', 'Monotone spoken word'], ans: 0, why: 'Major 7th chords give lo-fi, jazz, and neo-soul their signature warm color.' },
+      ],
+      ep3: [
+        { q: 'What two chords form the smooth lo-fi loop taught in this lesson?', opts: ['Cmaj7 and Fmaj7', 'C and C#', 'E and E♭', 'B and B♭'], ans: 0, why: 'Alternating gently between Cmaj7 and Fmaj7 creates a relaxed, floating groove.' },
+        { q: 'What helps a two-chord loop sound like a real session player?', opts: ['Smooth transitions and steady breathing tempo', 'Playing as fast and loud as possible', 'Stopping for 5 seconds between chords', 'Randomly changing octaves each beat'], ans: 0, why: 'Relaxed, connected transitions keep the groove warm and effortless.' },
+      ],
+      g1: [
+        { q: 'What are the 6 standard guitar strings from thickest (lowest pitch) to thinnest (highest)?', opts: ['E–A–D–G–B–e', 'C–D–E–F–G–A', 'G–D–A–E–B–f', 'A–B–C–D–E–F'], ans: 0, why: 'From thickest to thinnest: E – A – D – G – B – e.' },
+        { q: 'Which string on a standard guitar produces the LOWEST pitched note?', opts: ['The thickest E string', 'The thinnest e string', 'The G string', 'The B string'], ans: 0, why: 'Thicker strings vibrate more slowly, creating lower pitches.' },
+      ],
+      g2: [
+        { q: 'Where should you press with your fingertip on a fret to avoid buzzing?', opts: ['Just behind the metal fret wire', 'Directly on top of the bridge', 'Right on top of the tuning peg', 'Halfway off the neck'], ans: 0, why: 'Pressing just behind the fret wire gives a crisp, buzz-free tone with less pressure.' },
+        { q: 'Which part of your finger should touch the string for clean single notes?', opts: ['The curved fingertip', 'The flat palm', 'The whole forearm', 'Your fingernail side'], ans: 0, why: 'Using your fingertip keeps you from accidentally muting neighboring strings.' },
+      ],
+      g3: [
+        { q: 'What two scale degrees make up a classic rock power chord?', opts: ['Root + 5th', 'Root + 2nd', '3rd + 7th', '4th + 6th'], ans: 0, why: 'A power chord pairs the Root note with its 5th (e.g., E + B or C + G).' },
+        { q: 'Why do power chords sound great with electric guitar distortion?', opts: ['Simple Root + 5th stays punchy and clear', 'They have no pitch at all', 'They are only played backwards', 'They use every string at once'], ans: 0, why: 'Because there is no 3rd interval, power chords avoid muddy overtones under gain.' },
+      ],
+      ac1: [
+        { q: 'Where should you strum on an acoustic guitar for a full, balanced tone?', opts: ['Over the sound hole', 'Right next to the tuning pegs', 'Behind the guitar body', 'On the very end of the neck'], ans: 0, why: 'Strumming near or slightly over the sound hole projects the warmest balance.' },
+        { q: 'What common tension mistake should beginners avoid?', opts: ['Hunching shoulders tightly up', 'Sitting upright and relaxed', 'Keeping the wrist loose', 'Supporting the guitar evenly'], ans: 0, why: 'Relaxed shoulders keep your picking arm smooth and prevent fatigue.' },
+      ],
+      ac2: [
+        { q: 'What is the rhythm feel of the classic campfire strumming pattern?', opts: ['Down – Down – Up – Up – Down – Up', 'Only single hits once per minute', 'Random taps on the neck', 'Fast trills only'], ans: 0, why: 'D–D–U–U–D–U locks into the pulse of thousands of acoustic songs.' },
+        { q: 'Which motion keeps your strumming in time even when you skip hitting the strings?', opts: ['Keeping your strumming hand swinging steadily', 'Freezing your arm after every hit', 'Closing your eyes and speeding up', 'Pressing harder on the frets'], ans: 0, why: 'A steady pendulum arm motion acts like your internal metronome.' },
+      ],
+      b1: [
+        { q: 'What are the 4 standard bass guitar strings from lowest to highest?', opts: ['E–A–D–G', 'C–F–B–E', 'G–B–D–F', 'D–G–C–F'], ans: 0, why: 'Bass shares the lowest 4 strings of a guitar (one octave lower): E–A–D–G.' },
+        { q: 'Which plucking habit builds the most even bass groove?', opts: ['Alternating index and middle fingers', 'Only poking with the pinky', 'Pulling all strings at once', 'Never muting open strings'], ans: 0, why: 'Alternating two fingers ("walking") keeps fast and steady bass lines smooth.' },
+      ],
+      b2: [
+        { q: 'Which note does a bass player usually anchor on beat 1 of each chord?', opts: ['The Root note of the chord', 'A random sharp note', 'The highest note available', 'Silence every single measure'], ans: 0, why: 'The root note locks the harmony together with the drums.' },
+        { q: 'What are the I – IV – V root notes in the key of C?', opts: ['C, F, and G', 'D, E, and F', 'A, B, and C', 'G, A, and B'], ans: 0, why: 'In C Major: I = C, IV = F, and V = G.' },
+      ],
+      v1: [
+        { q: 'What are the 4 violin strings tuned from lowest to highest?', opts: ['G–D–A–E', 'E–A–D–G', 'C–G–D–A', 'F–C–G–D'], ans: 0, why: 'Violins are tuned in 5ths from lowest to highest: G – D – A – E.' },
+        { q: 'What creates the smoothest, most even tone on open violin strings?', opts: ['Steady, parallel bow speed and light weight', 'Slamming the bow down hard', 'Moving the bow diagonally fast', 'Bouncing randomly off the bridge'], ans: 0, why: 'Even speed and relaxed weight let the string sing cleanly without scratchiness.' },
+      ],
+      v2: [
+        { q: 'What is a great mental image for shaping expressive violin melodies?', opts: ['Singing like a human voice taking breaths', 'Typing as loud and flat as possible', 'Cutting every note off immediately', 'Playing at one rigid volume forever'], ans: 0, why: 'Thinking like a singer naturally creates gentle rises, falls, and pauses.' },
+        { q: 'What does "phrasing" mean in music?', opts: ['Shaping groups of notes into musical sentences', 'Tuning the strings up an octave', 'Using only one note forever', 'Ignoring the tempo completely'], ans: 0, why: 'Phrasing gives melodies emotion and direction, just like punctuation in speech.' },
+      ],
+      o1: [
+        { q: 'How does an organ sound behave while you hold down a key?', opts: ['Full, steady sustain until you release', 'Immediately fades to silence in 0.1s', 'Bounces like a rubber ball', 'Only makes a drum kick'], ans: 0, why: 'Unlike a piano, an organ sustains at full volume for as long as the key is held.' },
+        { q: 'Why is clean key release so important on an organ?', opts: ['The exact moment you lift cuts the note off', 'Lifting keys changes the tuning', 'You never release keys on an organ', 'Lifting keys makes the sound louder'], ans: 0, why: 'Since notes do not decay naturally, timing your release shapes the rhythm.' },
+      ],
+      sy1: [
+        { q: 'How many notes are in a Minor Pentatonic scale?', opts: ['5 notes', '3 notes', '10 notes', '12 notes'], ans: 0, why: '"Penta" means 5 — those 5 notes blend cleanly with almost no clashing.' },
+        { q: 'Why is the Minor Pentatonic scale great for synth lead hooks?', opts: ['Almost any note combination sounds good', 'It has zero pitch', 'It only works on drums', 'It skips the keyboard entirely'], ans: 0, why: 'Removing the trickiest half-steps lets beginners improvise catchy melodies right away.' },
+      ],
+      x1: [
+        { q: 'What technique keeps xylophone bars ringing bright and clear?', opts: ['Letting the mallet bounce right back up', 'Pressing the mallet flat onto the bar', 'Hitting with your whole fist', 'Covering the bar with your other hand'], ans: 0, why: 'A quick rebound lets the wooden bar vibrate freely without damping.' },
+        { q: 'Which sticking habit helps you play smoother xylophone melodies?', opts: ['Alternating left and right hands', 'Using only one finger', 'Always crossing blindly', 'Holding the mallet tightly in the middle'], ans: 0, why: 'Alternating hands keeps your tone balanced and helps you move faster between bars.' },
+      ],
+      f1: [
+        { q: 'How should you approach melodies on the flute for natural phrasing?', opts: ['Smooth, steady airflow with natural breaths', 'Harsh bursts that cut every note short', 'Holding your breath until dizzy', 'Ignoring note lengths'], ans: 0, why: 'Steady air support produces a warm, singing flute tone.' },
+        { q: 'Which musical element gives a flute melody a vocal, singing quality?', opts: ['Gentle breathing pauses between phrases', 'Pounding loud accents on every note', 'Playing only low bass notes', 'Skipping every other beat'], ans: 0, why: 'Natural breath points mirror how singers phrase lyrics.' },
+      ],
+      t1: [
+        { q: 'Which notes form the classic heroic trumpet fanfare shown in this lesson?', opts: ['C – E – G – C', 'C – C# – D – D#', 'F – F# – G – G#', 'B – C – B – C'], ans: 0, why: 'Open brass fanfares shine on the strong harmonic chord tones C–E–G–C.' },
+        { q: 'What gives trumpet melodies their crisp, bold character?', opts: ['Clean starts ("attacks") on strong harmonic notes', 'Muffled, trailing pauses', 'Very quiet humming', 'Only playing random black keys'], ans: 0, why: 'Confident note starts on triad/octave tones create the iconic brass fanfare sound.' },
+      ],
+      d1: [
+        { q: 'Which are the "Big 3" core voices of a standard drum kit?', opts: ['Kick, Snare & Hi-Hat', 'Flute, Bass & Cello', 'Organ, Synth & Harp', 'Cowbell, Triangle & Gong'], ans: 0, why: 'Kick (low boom), Snare (sharp backbeat), and Hi-Hat (timekeeping tick) anchor almost every beat.' },
+        { q: 'Which drum gives the deep, low "BOOM" usually heard on beats 1 and 3?', opts: ['Kick (Bass Drum)', 'Hi-Hat', 'Crash Cymbal', 'Ride Bell'], ans: 0, why: 'The Kick drum anchors the bottom end of the groove.' },
+      ],
+      d2: [
+        { q: 'In a classic 4/4 "Boom-Chick" rock beat, which beats does the Snare hit?', opts: ['Beats 2 and 4', 'Beats 1 and 3', 'Only beat 1', 'Never'], ans: 0, why: 'Kick on 1 & 3, Snare on 2 & 4 (the backbeat), and Hi-Hat keeping steady ticks.' },
+        { q: 'What is the main job of the Hi-Hat in a basic rock beat?', opts: ['Keeping steady time across every beat', 'Replacing the melody guitar', 'Playing the lowest bass note', 'Stopping the song instantly'], ans: 0, why: 'Steady hi-hat ticks act like the clock that glues the kick and snare together.' },
+      ],
+      d3: [
+        { q: 'What is a drum fill mainly used for?', opts: ['Transitioning smoothly into a new section like a chorus', 'Ending the song silently on beat 1', 'Tuning the guitar', 'Replacing all steady beats forever'], ans: 0, why: 'A brief run around the toms builds energy right before the chorus drops.' },
+        { q: 'Which cymbal usually marks the big landing on beat 1 after a drum fill?', opts: ['Crash Cymbal', 'Closed Hi-Hat', 'Floor Tom', 'Woodblock'], ans: 0, why: 'A Crash cymbal with a Kick on beat 1 gives the chorus a huge, satisfying arrival.' },
+      ],
+    };
+
+    const lessonTestState = {
+      lessonId: null,
+      open: false,
+      qIdx: 0,
+      selected: null,
+      answeredCorrect: false,
+      feedback: '',
+      passed: false,
+    };
+
+    function playMasteryChime() {
+      // Celebratory ascending C-major arpeggio
+      [60, 64, 67, 72].forEach((m, idx) => {
+        setTimeout(() => { try { playSynthNote(m, 0.55); } catch (e) {} }, idx * 90);
+      });
+    }
+
+    function countTotalLessonsAndMastered() {
+      let total = 0, mastered = 0;
+      Object.values(INSTRUMENT_ACADEMIES).forEach(acad => {
+        acad.lessons.forEach(l => {
+          total += 1;
+          if (state.masteredLessons.has(l.id)) mastered += 1;
+        });
+      });
+      return { total, mastered };
+    }
+
+    function updateOverviewMasteryCounter() {
+      const el = document.getElementById('ovMasteryTotal');
+      if (!el) return;
+      const { total, mastered } = countTotalLessonsAndMastered();
+      el.textContent = `${mastered} / ${total}`;
+    }
+
+    function renderLessonTest(cur) {
+      const qs = LESSON_TESTS[cur.id] || [];
+      const body = document.getElementById('lessonTestBody');
+      const actionBtn = document.getElementById('lessonTestActionBtn');
+      const statusPill = document.getElementById('lessonTestStatusPill');
+      const alreadyDone = state.masteredLessons.has(cur.id);
+
+      if (lessonTestState.lessonId !== cur.id) {
+        lessonTestState.lessonId = cur.id;
+        lessonTestState.open = false;
+        lessonTestState.qIdx = 0;
+        lessonTestState.selected = null;
+        lessonTestState.answeredCorrect = false;
+        lessonTestState.feedback = '';
+        lessonTestState.passed = false;
+      }
+
+      if (alreadyDone && !lessonTestState.open) {
+        statusPill.textContent = '✓ Test Passed · Mastered';
+        statusPill.className = 'text-[10px] font-bold mono px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/35';
+        actionBtn.textContent = 'Retake Test';
+        body.classList.add('hidden');
+      } else if (!lessonTestState.open) {
+        statusPill.textContent = `Pass ${qs.length} questions → +1 mastery`;
+        statusPill.className = 'text-[10px] font-bold mono px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30';
+        actionBtn.textContent = 'Start Test';
+        body.classList.add('hidden');
+      } else {
+        body.classList.remove('hidden');
+        if (lessonTestState.passed) {
+          statusPill.textContent = '🎉 Passed!';
+          statusPill.className = 'text-[10px] font-bold mono px-2 py-0.5 rounded-full bg-emerald-500/25 text-emerald-300 border border-emerald-500/40';
+          actionBtn.textContent = 'Close Test';
+          const data = getCurrentAcademyData();
+          const hasNext = selectedLessonIdx < data.lessons.length - 1;
+          body.innerHTML = `
+            <div class="bg-emerald-500/15 border border-emerald-500/35 rounded-lg p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div>
+                <div class="text-xs font-extrabold text-emerald-300">Awesome work — you passed this lesson!</div>
+                <div class="text-[11px] text-slate-200 mt-0.5">Mastery is now saved for this lesson (+1 when completed the first time).</div>
+              </div>
+              ${hasNext ? `<button id="ltNextLessonBtn" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition">Next Lesson →</button>` : `<button id="ltCloseDoneBtn" class="shrink-0 px-3 py-1.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">All Lessons Done!</button>`}
+            </div>
+          `;
+          const nextBtn = document.getElementById('ltNextLessonBtn');
+          if (nextBtn) {
+            nextBtn.onclick = () => {
+              selectedLessonIdx += 1;
+              renderRoadmap();
+            };
+          }
+          const doneBtn = document.getElementById('ltCloseDoneBtn');
+          if (doneBtn) {
+            doneBtn.onclick = () => {
+              lessonTestState.open = false;
+              renderLessonTest(cur);
+            };
+          }
+        } else {
+          const item = qs[lessonTestState.qIdx];
+          statusPill.textContent = `Question ${lessonTestState.qIdx + 1} of ${qs.length}`;
+          statusPill.className = 'text-[10px] font-bold mono px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-200 border border-purple-500/35';
+          actionBtn.textContent = 'Hide Test';
+          body.innerHTML = `
+            <div class="text-xs font-bold text-white leading-snug">${item.q}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              ${item.opts.map((opt, idx) => {
+                let cls = 'bg-[#141d33] border-[#2b3c64] text-slate-200 hover:border-sky-400';
+                if (lessonTestState.selected === idx) {
+                  cls = (idx === item.ans)
+                    ? 'bg-emerald-500/25 border-emerald-400 text-emerald-200'
+                    : 'bg-rose-500/25 border-rose-400 text-rose-200';
+                }
+                return `<button data-lt-opt="${idx}" class="lt-opt-btn text-left text-xs font-semibold px-3 py-2 rounded-lg border transition ${cls}">${opt}</button>`;
+              }).join('')}
+            </div>
+            ${lessonTestState.feedback ? `<div class="text-[11px] px-2.5 py-1.5 rounded-lg border ${lessonTestState.answeredCorrect ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-200' : 'bg-rose-500/10 border-rose-500/30 text-rose-200'}">${lessonTestState.feedback}</div>` : ''}
+            ${lessonTestState.answeredCorrect ? `<div class="flex justify-end"><button id="ltNextQBtn" class="px-3 py-1 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">${lessonTestState.qIdx < qs.length - 1 ? 'Next Question →' : 'Finish & Earn Mastery ✓'}</button></div>` : ''}
+          `;
+
+          body.querySelectorAll('.lt-opt-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              if (lessonTestState.answeredCorrect) return;
+              const picked = parseInt(btn.dataset.ltOpt, 10);
+              lessonTestState.selected = picked;
+              if (picked === item.ans) {
+                lessonTestState.answeredCorrect = true;
+                lessonTestState.feedback = `✓ Correct! ${item.why}`;
+                try { playSynthNote(72, 0.25); } catch (e) {}
+              } else {
+                lessonTestState.answeredCorrect = false;
+                lessonTestState.feedback = `✗ Not quite — try another answer!`;
+                try { playSynthNote(48, 0.2); } catch (e) {}
+              }
+              renderLessonTest(cur);
+            });
+          });
+
+          const nextQBtn = document.getElementById('ltNextQBtn');
+          if (nextQBtn) {
+            nextQBtn.onclick = () => {
+              if (lessonTestState.qIdx < qs.length - 1) {
+                lessonTestState.qIdx += 1;
+                lessonTestState.selected = null;
+                lessonTestState.answeredCorrect = false;
+                lessonTestState.feedback = '';
+                renderLessonTest(cur);
+              } else {
+                const wasAlreadyMastered = state.masteredLessons.has(cur.id);
+                state.masteredLessons.add(cur.id);
+                saveMasteredLessons();
+                lessonTestState.passed = true;
+                playMasteryChime();
+                updateOverviewMasteryCounter();
+                if (!wasAlreadyMastered) {
+                  showToast(`Mastery +1! "${cur.title}" mastered.`);
+                } else {
+                  showToast(`Great review! "${cur.title}" test passed again.`);
+                }
+                renderRoadmap();
+              }
+            };
+          }
+        }
+      }
+
+      actionBtn.onclick = () => {
+        if (!lessonTestState.open) {
+          lessonTestState.open = true;
+          lessonTestState.qIdx = 0;
+          lessonTestState.selected = null;
+          lessonTestState.answeredCorrect = false;
+          lessonTestState.feedback = '';
+          lessonTestState.passed = false;
+        } else {
+          lessonTestState.open = false;
+        }
+        renderLessonTest(cur);
+      };
+    }
+
     function renderRoadmap() {
       const data = getCurrentAcademyData();
       const lessons = data.lessons;
@@ -2746,6 +3291,7 @@
       const doneCount = lessons.filter(l => state.masteredLessons.has(l.id)).length;
       document.getElementById('academyProgressPill').textContent = `${doneCount} / ${lessons.length} lessons`;
       document.getElementById('roadmapHeading').textContent = `${data.name} — Step-by-Step Lessons`;
+      updateOverviewMasteryCounter();
 
       const grid = document.getElementById('roadmapGrid');
       grid.innerHTML = lessons.map((ls, i) => {
@@ -2770,14 +3316,20 @@
       document.getElementById('lessonDetailGoal').innerHTML = `<strong>Goal:</strong> ${cur.goal}`;
       document.getElementById('lessonDetailSteps').innerHTML = cur.steps.map(st => `<li>${st}</li>`).join('');
       document.getElementById('lessonDetailMistake').textContent = cur.mistake;
+
+      const isMastered = state.masteredLessons.has(cur.id);
       const doneChk = document.getElementById('lessonDoneChk');
-      doneChk.checked = state.masteredLessons.has(cur.id);
-      doneChk.onchange = () => {
-        if (doneChk.checked) state.masteredLessons.add(cur.id);
-        else state.masteredLessons.delete(cur.id);
-        saveMasteredLessons();
-        renderRoadmap();
-      };
+      const doneLbl = document.getElementById('lessonDoneLabel');
+      const doneTxt = document.getElementById('lessonDoneText');
+      doneChk.checked = isMastered;
+      doneChk.disabled = true;
+      if (isMastered) {
+        doneTxt.textContent = '✓ Mastered';
+        doneLbl.className = 'flex items-center gap-1.5 text-xs font-bold text-emerald-300 bg-emerald-500/10 px-2.5 py-1 rounded-lg border border-emerald-500/35';
+      } else {
+        doneTxt.textContent = '🔒 Pass test to master';
+        doneLbl.className = 'flex items-center gap-1.5 text-xs font-bold text-slate-300 bg-[#0b1020] px-2.5 py-1 rounded-lg border border-[#2d3e66]';
+      }
 
       const jumpRow = document.getElementById('lessonDetailJumpRow');
       if (cur.jump) {
@@ -2791,6 +3343,8 @@
       } else {
         jumpRow.innerHTML = '';
       }
+
+      renderLessonTest(cur);
     }
 
     function switchAcademyModule(mod) {
@@ -2801,7 +3355,7 @@
         t.classList.toggle('text-white', on);
         t.classList.toggle('text-slate-300', !on);
       });
-      ['guide', 'roadmap', 'sight', 'chords', 'fingers', 'ear'].forEach(m => {
+      ['guide', 'roadmap', 'sight', 'chords', 'fingers', 'ear', 'rhythm', 'theory'].forEach(m => {
         document.getElementById(`mod-${m}`).classList.toggle('hidden', m !== mod);
       });
       state.academyHighlightMidis.clear();
@@ -2812,22 +3366,38 @@
       else if (mod === 'sight') pickNextSightNote();
       else if (mod === 'chords') updateChordExplorer(null);
       else if (mod === 'fingers') applyPianoPosition(activePositionKey, false);
+      else if (mod === 'rhythm') renderRhythmLab();
+      else if (mod === 'theory') renderTheoryLab();
       applyAcademyOverlays();
     }
 
     function switchMainView(view) {
       state.activeView = view;
+      const isOverview = view === 'overview';
       const isGame = view === 'game';
+      const isAcademy = view === 'academy';
+
+      document.getElementById('viewOverview').classList.toggle('hidden', !isOverview);
       document.getElementById('viewGame').classList.toggle('hidden', !isGame);
-      document.getElementById('viewAcademy').classList.toggle('hidden', isGame);
+      document.getElementById('viewAcademy').classList.toggle('hidden', !isAcademy);
+      document.getElementById('instrumentSection').classList.toggle('hidden', isOverview);
+
+      document.getElementById('navOverviewBtn').className = isOverview
+        ? 'main-nav-btn px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 shadow transition flex items-center gap-1.5'
+        : 'main-nav-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5';
       document.getElementById('navGameBtn').className = isGame
         ? 'main-nav-btn px-3 py-1.5 rounded-lg bg-sky-500 text-slate-950 shadow transition flex items-center gap-1.5'
         : 'main-nav-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5';
-      document.getElementById('navAcademyBtn').className = !isGame
+      document.getElementById('navAcademyBtn').className = isAcademy
         ? 'main-nav-btn px-3 py-1.5 rounded-lg bg-purple-600 text-white shadow transition flex items-center gap-1.5'
         : 'main-nav-btn px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition flex items-center gap-1.5';
 
-      if (!isGame) {
+      if (isOverview) {
+        state.isPlaying = false;
+        stopBackingAudio();
+        updatePlayButtonUI();
+        updateOverviewMasteryCounter();
+      } else if (isAcademy) {
         state.isPlaying = false;
         stopBackingAudio();
         updatePlayButtonUI();
@@ -2840,6 +3410,167 @@
         renderInstrument();
         resizeCanvas();
       }
+    }
+
+
+    // --- MODULE 6: RHYTHM & TIMING LAB ---
+    const NOTE_VALUES_DATA = [
+      { sym: '𝅝', name: 'Whole Note', beats: 4, count: 'Hold: 1-2-3-4', dur: 1.8 },
+      { sym: '𝅗𝅥.', name: 'Dotted Half', beats: 3, count: 'Hold: 1-2-3', dur: 1.35 },
+      { sym: '𝅗𝅥', name: 'Half Note', beats: 2, count: 'Hold: 1-2', dur: 0.9 },
+      { sym: '♩', name: 'Quarter Note', beats: 1, count: '1 beat each', dur: 0.45 },
+      { sym: '♪', name: 'Eighth Note', beats: 0.5, count: '1-and 2-and', dur: 0.22 },
+      { sym: '♬', name: 'Sixteenth', beats: 0.25, count: '1-e-and-a', dur: 0.12 },
+    ];
+    let metroTimer = null, metroRunning = false, metroBeat = 0, metroLastBeatMs = 0;
+
+    function getTempoName(bpm) {
+      if (bpm < 76) return 'Adagio (Slow)';
+      if (bpm < 100) return 'Andante (Walking)';
+      if (bpm < 118) return 'Moderato (Medium)';
+      if (bpm < 152) return 'Allegro (Fast)';
+      return 'Presto (Very Fast)';
+    }
+
+    function playClickWoodblock(accent = false) {
+      ensureAudio();
+      if (isMuted) return;
+      const now = audioCtx.currentTime;
+      const o = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      o.type = 'triangle';
+      o.frequency.setValueAtTime(accent ? 1150 : 780, now);
+      o.frequency.exponentialRampToValueAtTime(accent ? 680 : 480, now + 0.04);
+      g.gain.setValueAtTime(accent ? 0.55 : 0.32, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+      o.connect(g); g.connect(masterGain);
+      o.start(now); o.stop(now + 0.07);
+    }
+
+    function renderMetroDots() {
+      const beats = parseInt(document.getElementById('timeSigSelect').value, 10) || 4;
+      const wrap = document.getElementById('metroBeatDots');
+      wrap.innerHTML = Array.from({ length: beats }, (_, i) => {
+        const active = metroRunning && i === (metroBeat % beats);
+        const cls = active
+          ? (i === 0 ? 'bg-amber-400 scale-125 shadow-lg shadow-amber-400/60 text-slate-950' : 'bg-sky-400 scale-115 shadow-lg shadow-sky-400/60 text-slate-950')
+          : 'bg-[#1a243d] text-slate-400';
+        return `<span class="w-8 h-8 rounded-full font-extrabold mono text-xs flex items-center justify-center transition-all ${cls}">${i + 1}</span>`;
+      }).join('');
+    }
+
+    function stopMetronome() {
+      metroRunning = false;
+      clearInterval(metroTimer);
+      metroTimer = null;
+      const btn = document.getElementById('metroToggleBtn');
+      if (btn) { btn.textContent = '▶ Start Metronome'; btn.className = 'flex-1 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition'; }
+      renderMetroDots();
+    }
+
+    function startMetronome() {
+      stopMetronome();
+      ensureAudio();
+      metroRunning = true;
+      metroBeat = 0;
+      const bpm = parseInt(document.getElementById('metroBpmSlider').value, 10) || 120;
+      const beats = parseInt(document.getElementById('timeSigSelect').value, 10) || 4;
+      const ms = (60 / bpm) * 1000;
+      const tick = () => {
+        const isOne = (metroBeat % beats) === 0;
+        playClickWoodblock(isOne);
+        metroLastBeatMs = performance.now();
+        renderMetroDots();
+        metroBeat++;
+      };
+      tick();
+      metroTimer = setInterval(tick, ms);
+      const btn = document.getElementById('metroToggleBtn');
+      if (btn) { btn.textContent = '■ Stop Metronome'; btn.className = 'flex-1 py-2 rounded-xl bg-rose-500 hover:bg-rose-400 text-white font-extrabold text-xs transition'; }
+    }
+
+    function renderRhythmLab() {
+      const grid = document.getElementById('noteValuesGrid');
+      grid.innerHTML = NOTE_VALUES_DATA.map((nv, i) => `
+        <button data-nv="${i}" class="nv-btn bg-[#0b1020] hover:bg-[#192642] border border-[#253354] hover:border-sky-400 rounded-xl p-2.5 text-left transition flex items-center gap-2.5">
+          <span class="text-2xl text-amber-300 w-7 text-center">${nv.sym}</span>
+          <div class="leading-tight">
+            <div class="text-xs font-extrabold text-white">${nv.name}</div>
+            <div class="text-[10px] text-sky-300 mono">${nv.beats} beat${nv.beats === 1 ? '' : 's'}</div>
+            <div class="text-[9.5px] text-slate-400">${nv.count}</div>
+          </div>
+        </button>
+      `).join('');
+      grid.querySelectorAll('.nv-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const nv = NOTE_VALUES_DATA[parseInt(btn.dataset.nv, 10)];
+          const reps = nv.beats < 1 ? (nv.beats === 0.5 ? 2 : 4) : 1;
+          for (let r = 0; r < reps; r++) {
+            setTimeout(() => { playSynthNote(60, nv.dur, true); flashInstrumentElement('', 60); }, r * (nv.dur * 1000 + 30));
+          }
+        });
+      });
+      renderMetroDots();
+    }
+
+    // --- MODULE 7: KEY SIGNATURES, PROGRESSIONS & DYNAMICS ---
+    const KEY_SIGS = [
+      { name: 'C Major', root: 60, sig: '0 sharps/flats', desc: 'All white keys! Easiest starting key on piano.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'G Major', root: 55, sig: '1 sharp (F♯)', desc: 'Only black key is F♯. Bright, cheerful sound.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'D Major', root: 62, sig: '2 sharps (F♯, C♯)', desc: 'Great for upbeat pop, folk, and violin.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'A Major', root: 57, sig: '3 sharps (F♯, C♯, G♯)', desc: 'Warm, glowing guitar & piano key.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'E Major', root: 52, sig: '4 sharps', desc: 'F♯, C♯, G♯, D♯ — bold and resonant.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'F Major', root: 53, sig: '1 flat (B♭)', desc: 'Only black key is B♭ (thumb-under exception!).', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'B♭ Major', root: 58, sig: '2 flats (B♭, E♭)', desc: 'Popular in jazz, brass bands, and ballads.', scale: [0,2,4,5,7,9,11,12] },
+      { name: 'E♭ Major', root: 63, sig: '3 flats (B♭, E♭, A♭)', desc: 'Rich, soulful, cinematic key.', scale: [0,2,4,5,7,9,11,12] },
+    ];
+    let selectedKeySigIdx = 0;
+
+    const PROGRESSIONS = [
+      { name: 'I – V – vi – IV (Pop Anthem)', chords: [[60,64,67],[55,59,62],[57,60,64],[53,57,60]], desc: 'C → G → Am → F (hundreds of hit songs!)' },
+      { name: 'I – IV – V – I (Classic)', chords: [[60,64,67],[53,57,60],[55,59,62],[60,64,67]], desc: 'C → F → G → C (the foundation of harmony)' },
+      { name: 'ii – V – I (Jazz Cadence)', chords: [[62,65,69],[55,59,62],[60,64,67]], desc: 'Dm → G → C (smooth tension & resolution)' },
+      { name: 'vi – IV – I – V (Emotional)', chords: [[57,60,64],[53,57,60],[60,64,67],[55,59,62]], desc: 'Am → F → C → G (modern ballads)' },
+    ];
+
+    function renderTheoryLab() {
+      const grid = document.getElementById('keySigGrid');
+      grid.innerHTML = KEY_SIGS.map((k, i) => `
+        <button data-ks="${i}" class="ks-btn py-1.5 px-2 rounded-lg text-[11px] font-bold mono border transition ${i === selectedKeySigIdx ? 'bg-purple-600 border-purple-300 text-white' : 'bg-[#0b1020] border-[#253354] text-slate-300 hover:border-sky-400'}">${k.name.replace(' Major', '')}</button>
+      `).join('');
+      const cur = KEY_SIGS[selectedKeySigIdx];
+      document.getElementById('keySigDetail').innerHTML = `<strong class="text-amber-300">${cur.name}</strong> — <span class="mono text-sky-300">${cur.sig}</span><br/><span class="text-slate-300">${cur.desc}</span>`;
+      const midis = cur.scale.map(iv => cur.root + iv);
+      state.academyHighlightMidis = new Set(midis);
+      state.academyRootMidi = cur.root;
+      state.academyFingers.clear();
+      applyAcademyOverlays();
+
+      grid.querySelectorAll('.ks-btn').forEach(btn => {
+        btn.addEventListener('click', () => { selectedKeySigIdx = parseInt(btn.dataset.ks, 10); renderTheoryLab(); });
+      });
+
+      const pList = document.getElementById('progressionsList');
+      pList.innerHTML = PROGRESSIONS.map((pr, i) => `
+        <button data-pr="${i}" class="pr-btn text-left bg-[#0b1020] hover:bg-[#192642] border border-[#253354] hover:border-amber-400 rounded-xl px-3 py-2 transition">
+          <div class="text-xs font-extrabold text-white">${pr.name}</div>
+          <div class="text-[10.5px] text-amber-300 mono">${pr.desc}</div>
+        </button>
+      `).join('');
+      pList.querySelectorAll('.pr-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pr = PROGRESSIONS[parseInt(btn.dataset.pr, 10)];
+          ensureAudio();
+          pr.chords.forEach((ch, ci) => {
+            setTimeout(() => {
+              state.academyHighlightMidis = new Set(ch);
+              state.academyRootMidi = ch[0];
+              applyAcademyOverlays();
+              ch.forEach(m => { playSynthNote(m, 0.65, true); flashInstrumentElement('', m); });
+            }, ci * 720);
+          });
+        });
+      });
     }
 
     // =========================================================================
@@ -3010,8 +3741,13 @@
       document.getElementById('instrumentContainer').querySelectorAll(`[data-code="${e.code}"]`).forEach(el => el.classList.remove('active'));
     });
 
+    document.getElementById('navOverviewBtn').addEventListener('click', () => switchMainView('overview'));
     document.getElementById('navGameBtn').addEventListener('click', () => switchMainView('game'));
     document.getElementById('navAcademyBtn').addEventListener('click', () => switchMainView('academy'));
+    document.getElementById('ovGoGameBtn').addEventListener('click', () => switchMainView('game'));
+    document.getElementById('ovGoAcademyBtn').addEventListener('click', () => { switchMainView('academy'); switchAcademyModule('roadmap'); });
+    document.getElementById('ovGoRhythmBtn').addEventListener('click', () => { switchMainView('academy'); switchAcademyModule('rhythm'); });
+    document.getElementById('ovOpenSongsBtn').addEventListener('click', () => document.getElementById('openLibraryBtn').click());
 
     document.getElementById('spanSelect').addEventListener('change', (e) => {
       state.pianoSpan = parseInt(e.target.value, 10);
@@ -3200,6 +3936,39 @@
       } catch (err) { showToast(err.message); }
     });
 
+
+    document.getElementById('sightAccidentalToggle').addEventListener('change', pickNextSightNote);
+    document.getElementById('metroBpmSlider').addEventListener('input', (e) => {
+      const bpm = parseInt(e.target.value, 10) || 120;
+      document.getElementById('metroBpmLabel').textContent = bpm;
+      document.getElementById('tempoNamePill').textContent = getTempoName(bpm);
+      if (metroRunning) startMetronome();
+    });
+    document.getElementById('timeSigSelect').addEventListener('change', () => {
+      if (metroRunning) startMetronome();
+      else renderMetroDots();
+    });
+    document.getElementById('metroToggleBtn').addEventListener('click', () => {
+      if (metroRunning) stopMetronome(); else startMetronome();
+    });
+    document.getElementById('metroTapBtn').addEventListener('click', () => {
+      if (!metroRunning) { startMetronome(); return; }
+      const bpm = parseInt(document.getElementById('metroBpmSlider').value, 10) || 120;
+      const period = (60 / bpm) * 1000;
+      let diff = performance.now() - metroLastBeatMs;
+      if (diff > period / 2) diff -= period;
+      const ms = Math.round(diff);
+      const fb = document.getElementById('metroFeedback');
+      const sign = ms > 0 ? '+' : '';
+      if (Math.abs(ms) <= 45) { fb.textContent = `PERFECT! (${sign}${ms}ms)`; fb.className = 'text-center text-xs font-bold text-emerald-400 mono'; }
+      else if (Math.abs(ms) <= 105) { fb.textContent = `GREAT (${sign}${ms}ms)`; fb.className = 'text-center text-xs font-bold text-sky-400 mono'; }
+      else { fb.textContent = `${ms < 0 ? 'EARLY' : 'LATE'} (${sign}${ms}ms)`; fb.className = 'text-center text-xs font-bold text-amber-400 mono'; }
+    });
+    document.getElementById('playKeySigScaleBtn').addEventListener('click', () => {
+      const cur = KEY_SIGS[selectedKeySigIdx];
+      playDemoSequence(cur.scale.map(iv => cur.root + iv));
+    });
+
     window.addEventListener('resize', resizeCanvas);
 
     // =========================================================================
@@ -3210,10 +3979,12 @@
       initEarTrainer();
       renderBeginnerGuide();
       renderRoadmap();
+      updateOverviewMasteryCounter();
       resizeCanvas();
       renderInstrument();
       loadSong(BUILTIN_SONGS[0], true);
       renderSongList();
+      switchMainView('overview');
       requestAnimationFrame(gameLoop);
     });
   </script>
